@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101d22">
+<meta name="description" content="A trade war between two countries, opportunities for a third? An interactive guide to Cavalcanti, Ogeda & Ornelas (2026) on how the US–China trade war affected Brazilian local labour markets, with our replication and a soybean extension.">
+<title>The Third Country | The US–China trade war and Brazil's local labour markets</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#question">Skip to content</a>
+<div class="voyage" aria-hidden="true"><div class="voyage-line" id="voyageLine"></div><span class="voyage-ship" id="voyageShip"><svg viewBox="0 0 28 16" width="28" height="16"><path d="M2 9h24l-4 6H6z" fill="#ec8e71"/><rect x="7" y="4" width="5" height="5" fill="#a7d4c6"/><rect x="13" y="2" width="5" height="7" fill="#e8c07d"/><rect x="19" y="5" width="4" height="4" fill="#a7d4c6"/></svg></span></div>
+
+<header class="topbar">
+  <a class="wordmark" href="#top"><span class="mark">↗</span> THE THIRD COUNTRY</a>
+  <nav aria-label="Sections">
+    <a href="#question">Question</a><a href="#map">Map</a><a href="#evidence">Results</a><a href="#soybeans">Extension</a><a href="#quiz">Quiz</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- 1 · THE QUESTION -->
+<section id="question" class="hero hero-text">
+  <div class="hero-inner">
+    <div class="eyebrow"><span class="pulse"></span> 1 · THE QUESTION</div>
+    <h1>A trade war between two countries.<br><em>Opportunities for a third?</em></h1>
+    <p class="lead">In 2018, the US and China raised tariffs on each other’s goods. That could redirect trade toward other countries—including Brazil.</p>
+    <p class="lead">Did the trade war change formal employment and total wage bills in Brazil—and did the two sides’ tariffs have different effects?</p>
+    <div class="hero-actions"><a class="primary" href="#map">Explore the map <span>↘</span></a><a class="secondary" href="#evidence">The results ↗</a></div>
+  </div>
+  <figure class="hero-anim" aria-label="Animated illustration of trade diversion">
+    <svg id="tradeAnim" viewBox="0 0 520 400" role="img" aria-labelledby="animCap">
+      <defs><radialGradient id="glowBR"><stop offset="0" stop-color="#a7d4c6" stop-opacity=".55"/><stop offset="1" stop-color="#a7d4c6" stop-opacity="0"/></radialGradient></defs>
+      <path id="routeUS" d="M110,105 Q280,20 420,175" fill="none" stroke="#33515a" stroke-width="1.5" stroke-dasharray="3 6"/>
+      <path id="routeBR" d="M125,315 Q300,330 420,195" fill="none" stroke="#33515a" stroke-width="1.5" stroke-dasharray="3 6"/>
+      <g id="cargo"></g>
+      <g id="wall" opacity="0">
+        <line x1="318" y1="62" x2="348" y2="146" stroke="#ec8e71" stroke-width="5" stroke-linecap="round"/>
+        <line x1="318" y1="62" x2="348" y2="146" stroke="#101d22" stroke-width="5" stroke-dasharray="4 8"/>
+        <text x="356" y="82" class="anim-tag tariff">+25% tariff</text>
+        <text x="356" y="98" class="anim-small">on US soybeans,</text><text x="356" y="112" class="anim-small">July 2018</text>
+      </g>
+      <circle id="brGlow" cx="110" cy="318" r="70" fill="url(#glowBR)" opacity="0"/>
+      <g class="node"><circle cx="100" cy="100" r="30" fill="#1d3538" stroke="#8fb7d6" stroke-width="2"/><text x="100" y="105" class="anim-node">USA</text></g>
+      <g class="node"><circle cx="440" cy="185" r="36" fill="#1d3538" stroke="#e8d3a8" stroke-width="2"/><text x="440" y="190" class="anim-node">CHINA</text></g>
+      <g class="node"><circle cx="110" cy="318" r="32" fill="#1d3538" stroke="#a7d4c6" stroke-width="2"/><text x="110" y="323" class="anim-node">BRAZIL</text></g>
+      <g id="jobsQ" opacity="0"><text x="160" y="268" class="anim-tag jobs">more jobs?</text></g>
+      <text id="animYear" x="20" y="390" class="anim-year">2017</text>
+    </svg>
+    <figcaption>
+      <p id="animCap" class="anim-cap" aria-live="polite">Before the trade war, China buys soybeans and other goods from both the US and Brazil.</p>
+      <div class="anim-foot"><span>Illustration, not data</span><button type="button" id="animToggle" class="anim-btn" aria-pressed="false">Pause</button></div>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="summary shell" aria-labelledby="briefTitle">
+  <div class="summary-grid">
+    <div>
+      <div class="section-index">THE STUDY IN BRIEF</div>
+      <h2 id="briefTitle">Can a trade war create <em>jobs elsewhere?</em></h2>
+      <p>Cavalcanti, Ogeda and Ornelas (2026) compare Brazilian regions differently exposed to US and Chinese tariffs. We replicate their findings and examine soybeans separately.</p>
+    </div>
+    <aside class="summary-box">
+      <div class="smallcap">PAPER SUMMARY</div>
+      <dl class="brief">
+        <dt>Research question</dt><dd>Did US and Chinese tariffs affect employment and wage bills across Brazilian regions?</dd>
+        <dt>Approach</dt><dd>Compare 558 regions using their industries before the trade war.</dd>
+        <dt>Main result</dt><dd>Greater exposure to Chinese tariffs is linked to 2.1% higher formal employment and 2.3% higher wage bills, relative to less-exposed regions. US tariffs show no significant effect.</dd>
+        <dt>Our extension</dt><dd>For exposure to China’s tariffs on US goods, the estimated relationship weakens when soybean industries are excluded.</dd>
+        <dt>Limitation</dt><dd>Results are relative across regions, not national job totals.</dd>
+      </dl>
+      <div class="summary-foot">Cavalcanti, Ogeda &amp; Ornelas (2026), <i>Journal of International Economics</i> 161, 104249.</div>
+    </aside>
+  </div>
+</section>
+
+<!-- 1 · THE GEOGRAPHY -->
+<section id="map" class="section section-dark">
+  <div class="shell">
+    <div class="section-index">1 · THE GEOGRAPHY</div>
+    <details class="build-details">
+      <summary>How the paper builds the exposure index (4 steps)</summary>
+      <ol class="build-steps">
+        <li><b>Tariff per industry.</b> Take the trade-war tariff increase on each industry's products by the end of 2019.</li>
+        <li><b>Weight by the trade it hits.</b> Multiply it by the share of world trade in that industry that the tariff directly affects, using 2016 trade flows (for China's tariffs: China's imports from the US, divided by world trade in the industry). A large tariff on a tiny trade flow barely moves world markets.</li>
+        <li><b>Map to regions.</b> Average these industry shocks for each microregion, weighted by its 2016 employment shares across tradable industries.</li>
+        <li><b>Standardize.</b> Rescale so that the average microregion is 0 and one standard deviation is 1. This is done separately for China's tariffs on US goods and for US tariffs on Chinese goods. The two measures are negatively correlated (−0.35 in the paper).</li>
+      </ol>
+      <p class="build-formula">GMI<sub>i</sub><sup>C1</sup> = (M<sub>i,2016</sub><sup>C1←C2</sup> / M<sub>i,2016</sub><sup>W</sup>) · ln(1 + τ<sub>C1,i,2019</sub><sup>TW</sup>) &nbsp;and&nbsp; RTW<sub>r</sub><sup>C1</sup> = Σ<sub>i</sub> λ<sub>r,i</sub> · GMI<sub>i</sub><sup>C1</sup> &nbsp;(paper, Eqs. 3–4)</p>
+    </details>
+    <figure class="viz-card dark-card map-card">
+      <div class="viz-title">
+        <h2 class="viz-h" id="mapTitle">Which Brazilian regions were most exposed?</h2>
+        <p class="viz-sub">Explore tariff exposure across Brazil’s 558 microregions. <strong>Lighter = lower exposure; darker = higher exposure.</strong> The colors do not show jobs created. Each index is standardized around the national average.</p>
+      </div>
+      <div class="map-toolbar">
+        <div class="map-toggles">
+          <div class="control"><span class="control-label">The paper's measures</span>
+            <div class="toggle dark-toggle" role="group" aria-label="The paper's exposure measures">
+              <button type="button" data-mv="all" class="active" aria-pressed="true">China's tariffs</button>
+              <button type="button" data-mv="us" aria-pressed="false">US tariffs</button>
+            </div></div>
+          <div class="control"><span class="control-label">Our extension · China's tariffs</span>
+            <div class="toggle dark-toggle" role="group" aria-label="Our extension: parts of the China-tariff measure">
+              <button type="button" data-mv="soy_only" aria-pressed="false">Soybeans only</button>
+              <button type="button" data-mv="without_soy" aria-pressed="false">Excluding soybeans</button>
+            </div></div>
+        </div>
+        <div class="map-tools">
+          <label class="map-search"><span class="sr-only">Find a microregion</span><input id="mapSearch" list="regionList" placeholder="Find a microregion…" autocomplete="off"><datalist id="regionList"></datalist></label>
+          <button type="button" class="ghost-btn" id="mapReset">Reset selection</button>
+          <button type="button" class="tour-btn" id="tourStart">▶ Guided tour</button>
+        </div>
+      </div>
+      <div class="map-layout">
+        <div class="map-visual">
+          <svg id="brazilMap" class="brazil-map-svg" role="img" aria-label="Map of Brazil's 558 microregions coloured by the selected exposure measure"></svg>
+          <div id="mapTooltip" class="map-tooltip" hidden></div>
+          <div id="mapLegend" class="map-legend"></div>
+        </div>
+        <div class="map-side">
+          <section class="tour-card" id="tourCard" hidden aria-live="polite">
+            <div class="tour-top"><span class="smallcap" id="tourStep"></span><button type="button" class="tour-x" id="tourExit" aria-label="Exit tour">✕</button></div>
+            <h3 id="tourTitle"></h3><p id="tourText"></p>
+            <div class="tour-nav"><button type="button" id="tourPrev">← Back</button><div class="tour-dots" id="tourDots"></div><button type="button" id="tourNext" class="primary-btn">Next →</button></div>
+          </section>
+          <section class="ref-panel" id="refPanel" aria-live="polite"></section>
+          <section class="map-detail" id="mapDetail" aria-live="polite"></section>
+          <details class="dist-details" id="distDetails"><summary>More about the distribution</summary><ul class="ref-facts" id="distFacts"></ul></details>
+        </div>
+      </div>
+      <figcaption class="takeaway dark"><b>Takeaway:</b> <span id="mapTakeaway"></span></figcaption>
+      <p class="viz-source">Source: authors' replication data. China and US measures as in the paper's Figure 3; soybean views are our extension.</p>
+    </figure>
+  </div>
+</section>
+
+<!-- 2 · THE PAPER'S RESULTS -->
+<section id="evidence" class="section shell">
+  <div class="section-index">2 · THE PAPER'S RESULTS</div>
+  <div class="section-head single">
+    <div><h2>Did greater exposure bring<br>more jobs and <em>higher wage bills?</em></h2>
+      <p>The paper compares 2016–2021 growth across regions with different pre-war exposure. The wage bill is the total pay earned by formal workers, not an individual wage.</p></div>
+  </div>
+  <div class="evidence-cards four">
+    <div class="ev" id="evJobs"></div>
+    <div class="ev" id="evWage"></div>
+    <div class="ev muted-ev" id="evUS"></div>
+    <div class="ev muted-ev" id="evUSw"></div>
+  </div>
+  <p class="ev-explain"><b>How to read +2.1%:</b> a region one standard deviation more exposed to China’s tariffs had about 2.1% higher formal job growth than a comparable region. Results shown include both countries’ tariffs (Table 1, A.2/B.2).</p>
+
+  <figure class="table-card" id="table">
+    <div class="viz-title pad">
+      <h3>The paper's Table 1, replicated</h3>
+      <p class="viz-sub">Select an outcome and year. Earlier years test for pre-war differences.</p>
+    </div>
+    <div class="table-controls">
+      <div class="control"><span class="control-label">Outcome</span><div class="toggle small" role="group" aria-label="Outcome"><button type="button" data-to="employment" class="active" aria-pressed="true">Formal employment</button><button type="button" data-to="wage" aria-pressed="false">Wage bill</button></div></div>
+      <div class="control"><label class="control-label" for="tableYear">Change from 2016 to</label>
+        <select id="tableYear" class="year-select">
+          <optgroup label="After the trade war began"><option value="2021" selected>2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option></optgroup>
+          <optgroup label="Before the trade war (placebo)"><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option></optgroup>
+        </select></div>
+    </div>
+    <table id="resTable" class="res-table"><caption class="sr-only" id="tableCaption"></caption><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table>
+    <figcaption class="table-foot" id="tableFoot"></figcaption>
+  </figure>
+</section>
+
+<!-- 3 · OUR EXTENSION -->
+<section id="soybeans" class="section section-soft">
+  <div class="shell">
+    <div class="section-index">3 · OUR EXTENSION</div>
+    <div class="section-head single">
+      <div><h2>Our extension: do soybeans<br><em>drive the results?</em></h2>
+        <p>We examine <strong>China’s tariffs on US goods</strong> and compare Brazilian regions using exposure through all tradable industries, soybean-related industries only, or all other industries. The outcomes remain Brazilian formal employment and total wage bills—not exports.</p></div>
+    </div>
+    <figure class="viz-card soy-card">
+      <div class="viz-title with-toggle">
+        <div><h3 class="viz-h">How do the estimates change without soybeans?</h3>
+          <p class="viz-sub">Estimated difference in growth, 2016–2021. Lines show 95% confidence intervals.</p></div>
+        <div class="toggle" role="group" aria-label="Outcome"><button type="button" data-so="employment" class="active" aria-pressed="true">Formal employment</button><button type="button" data-so="wage" aria-pressed="false">Wage bill</button></div>
+      </div>
+      <p class="soy-headline" id="soyHeadline"></p>
+      <div id="soyChart" class="chart" role="img" aria-label="Dot and whisker plot of the coefficients for all industries, excluding soybeans and soybeans only"></div>
+      <div class="chart-key"><span><i class="dot filled"></i> significant at 5%</span><span><i class="dot hollow"></i> not significant</span><span><i class="bar"></i> 95% confidence interval</span></div>
+      <p class="soy-message">The relationship weakens without soybeans, but this does not establish their share of the effect.</p>
+      <details class="econ"><summary>How to read this carefully</summary>
+        <ul class="caveats">
+          <li><b>Our estimates, not the paper's.</b> Only the “all industries” row corresponds to the paper's Table 1 (panels A.2/B.2).</li>
+          <li><b>Separate scales.</b> Each index is standardized on its own (mean 0, SD 1 across the 558 regions), so “one SD” means something different in each row and the rows do not add up.</li>
+          <li><b>No share of the effect.</b> The drop from about 2.1% to 0.4% does not mean soybeans account for a particular percentage of the effect.</li>
+          <li><b>No test of the difference.</b> One estimate being significant and another not does not show that they differ significantly from each other; we did not test that.</li>
+          <li><b>Not independent.</b> Soybean exposure is correlated with exposure through other industries, so the soybean-only row is not a separate causal effect.</li>
+        </ul>
+        <table class="mini-table" id="soyTable"></table>
+      </details>
+      <p class="viz-source">Source: our extension (Table 2 of our report), same specification as the paper's A.2/B.2. Soybeans = CNAE 0115-6 and 0116-4 (soybeans and other oilseeds).</p>
+    </figure>
+    <span id="cvPaper" hidden></span><span id="cvSoy" hidden></span>
+    <div class="soy-limit-note">
+      <h3>A caution about our soybean extension</h3>
+      <p>Unlike the original paper, our soybean-only estimates show statistically significant differences before the trade war. This weakens their causal interpretation, without invalidating the original paper’s findings.</p>
+    </div>
+  <details class="viz-details" id="yearDetails">
+    <summary><span>Supporting chart: estimates year by year</span></summary>
+    <figure class="viz-card year-card">
+      <div class="viz-title">
+        <h3>Were the differences already visible before the trade war?</h3>
+        <p class="viz-sub">Separate regression estimates for each year, each comparing that year with 2016 (the reference year, which has no estimate). These are not employment levels and the points are not a time series.</p>
+      </div>
+      <div class="controls-panel">
+        <div class="control"><span class="control-label">Outcome</span><div class="toggle small" role="group" aria-label="Outcome"><button type="button" data-yo="employment" class="active" aria-pressed="true">Formal employment</button><button type="button" data-yo="wage" aria-pressed="false">Wage bill</button></div></div>
+        <div class="control"><span class="control-label">Exposure to</span><div class="toggle small" role="group" aria-label="Which tariffs"><button type="button" data-yt="CH" class="active" aria-pressed="true">China's tariffs</button><button type="button" data-yt="US" aria-pressed="false">US tariffs</button></div></div>
+        <div class="control"><span class="control-label">Exposure index</span><div class="toggle small" role="group" aria-label="Exposure index"><button type="button" data-yv="all" class="active" aria-pressed="true">All industries (paper)</button><button type="button" data-yv="without_soy" aria-pressed="false">Excluding soybeans</button><button type="button" data-yv="soy_only" aria-pressed="false">Soybeans only</button></div></div>
+      </div>
+      <div id="yearChart" class="chart" role="img" aria-label="Yearly regression estimates with 95% confidence intervals, relative to 2016"></div>
+      <div class="chart-key"><span><i class="dot filled"></i> significant at 5%</span><span><i class="dot hollow"></i> not significant</span><span><i class="bar"></i> 95% confidence interval</span></div>
+      <figcaption class="takeaway" id="yearTakeaway" aria-live="polite"></figcaption>
+      <p class="viz-source">Source: our replication of the paper's yearly regressions (Table 1, panels A.2/B.2) and our soybean extension.</p>
+    </figure>
+  </details>
+  </div>
+</section>
+
+<!-- 7 · CONCLUSION -->
+<section id="takeaways" class="section section-soft compact-conclusion">
+  <div class="shell">
+    <div class="section-index">4 · THE TAKEAWAY</div>
+    <h2>Trade diversion can create <em>opportunities elsewhere.</em></h2>
+    <p>The paper finds faster formal job and wage-bill growth in Brazilian regions more exposed to China's tariffs—not US tariffs. Our soybean extension suggests that agriculture matters, but its pre-war patterns call for caution. These are <strong>relative regional effects</strong>, not a count of jobs created across Brazil.</p>
+  </div>
+</section>
+
+<!-- 8 · QUIZ -->
+<section id="quiz" class="section quiz-section shell">
+  <div class="section-index">5 · TEST YOUR UNDERSTANDING</div>
+  <div class="section-head single">
+    <div><h2>Three questions,<br><em>getting harder.</em></h2><p>Try to answer before you reveal the solution.</p></div>
+  </div>
+  <div class="quiz-list">
+    <article class="question"><div class="q-top"><span>QUESTION 1 · INTERPRETATION</span><span>FOUNDATIONS</span></div>
+      <h3>In the employment regression, the outcome is ln(employment<sub>2021</sub>) − ln(employment<sub>2016</sub>) and exposure to China's tariffs is standardized. Its coefficient is 0.021 with a standard error of 0.009. What does this mean, economically and statistically?</h3>
+      <button type="button" class="reveal" aria-expanded="false">Reveal answer <span>+</span></button>
+      <div class="answer" hidden><p><b>Economically:</b> a microregion with one standard deviation more exposure had about 2.1% (0.021 log points) faster formal employment growth from 2016 to 2021 than a less exposed microregion in the same state, holding the 2016 controls fixed. It is a relative difference in growth, not a number of jobs and not a national effect.</p><p><b>Statistically:</b> t = 0.021 / 0.009 ≈ 2.3 &gt; 1.96, so the coefficient is significant at the 5% level (not at 1%). The 95% confidence interval is 0.021 ± 1.96 × 0.009, roughly 0.3% to 3.9%.</p><p>It is a conditional association. It is a causal effect only if exposure is unrelated to other drivers of regional job growth.</p></div>
+    </article>
+    <article class="question"><div class="q-top"><span>QUESTION 2 · IDENTIFICATION</span><span>INTERMEDIATE</span></div>
+      <h3>The exposure index weights each industry's tariff shock by the region's <i>2016</i> employment shares. Why 2016 rather than, say, 2019 shares? And what must hold for the estimates to be causal?</h3>
+      <button type="button" class="reveal" aria-expanded="false">Reveal answer <span>+</span></button>
+      <div class="answer" hidden><p><b>Why 2016:</b> the shares must be fixed before the shock. US investigations began in 2017 and the tariffs in 2018, so 2019 shares would already reflect the trade war: regions that gained would have larger shares in the affected industries, and exposure would partly measure the outcome itself (reverse causality, and anticipation effects). Using 2016 shares reduces this risk, but does not by itself make exposure exogenous.</p><p><b>What must hold:</b> the paper follows the shift-share framework of Borusyak, Hull and Jaravel (2022). (i) The industry shocks, i.e. tariffs weighted by affected trade, must be as good as randomly assigned relative to Brazilian regional trends. This is plausible because they were set by the US and China. (ii) There must be many independent shocks; the paper reports an inverse HHI of 82.16 across 174 industries, above the rule-of-thumb threshold of 20. These features support the design, but do not guarantee causality: conditional on the controls and state effects, exposure must still be unrelated to other determinants of regional employment trends. The pre-2016 placebo tests provide a useful, though incomplete, check.</p></div>
+    </article>
+    <article class="question"><div class="q-top"><span>QUESTION 3 · CRITICAL EVALUATION</span><span>ADVANCED</span></div>
+      <h3>In our extension, the soybean-only placebo estimates for employment are 0.019 (0.009) in 2013, 0.015 (0.007) in 2014 and 0.021 (0.008) in 2015, each relative to 2016. How should this affect our interpretation of the soybean extension? Does it invalidate the paper's main result?</h3>
+      <button type="button" class="reveal" aria-expanded="false">Reveal answer <span>+</span></button>
+      <div class="answer" hidden><p><b>Meaning:</b> the outcome is ln y<sub>t</sub> − ln y<sub>2016</sub>, so positive pre-trade-war coefficients mean soybean-exposed regions had relatively <i>more</i> jobs before 2016, consistent with relatively weaker employment growth between those pre-trade-war years and 2016; this does not establish absolute job losses. All three are significant at 5% (t ≈ 2.1, 2.1 and 2.6), so parallel trends looks doubtful for soybean exposure.</p><p><b>For the extension:</b> the post-2016 soybean estimate (0.023) may partly reflect this earlier path. A rebound after the decline would bias it upward; a continuing decline would bias it downward. So the soybean-specific estimate should be read with extra caution.</p><p><b>For the paper:</b> not necessarily. The paper's own placebo tests with the full index are not significant, which supports its design, and our result is not a test of the paper's specification. It does show that the soybean-specific exposure measure has concerning pre-trade-war patterns; it does not establish how much of the full-index effect soybeans explain. Natural next steps: allow for region-specific pre-trends, or check whether the result survives in other industries.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- 9 · SOURCES -->
+<section id="sources" class="sources-section sources-clean">
+  <div class="shell">
+    <div class="section-index">6 · SOURCES &amp; TEAM</div>
+    <h2>Sources &amp; team</h2>
+    <p class="sources-lead">Research by Cavalcanti, Ogeda &amp; Ornelas (2026). Replication and soybean extension by our team.</p>
+    <div class="source-links">
+      <a href="https://doi.org/10.1016/j.jinteco.2026.104249" target="_blank" rel="noopener noreferrer">Original paper ↗</a>
+      <a href="https://doi.org/10.17632/2zmtf6xggh.1" target="_blank" rel="noopener noreferrer">Replication data ↗</a>
+      <a href="https://github.com/tadin-m/Problem-Set-3-and-4-" target="_blank" rel="noopener noreferrer">Our code ↗</a>
+    </div>
+    <div class="footer-details">
+      <details class="econ"><summary>References and data sources</summary>
+        <p><strong>Paper:</strong> Cavalcanti, T., Ogeda, P. &amp; Ornelas, E. (2026). “The US–China Trade War Creates Jobs (Elsewhere).” <em>Journal of International Economics</em>, 161, 104249.</p>
+        <p><strong>Methods:</strong> Borusyak, K., Hull, P. &amp; Jaravel, X. (2022). “Quasi-Experimental Shift-Share Research Designs.” <em>Review of Economic Studies</em>, 89(1), 181–213.</p>
+        <p><strong>Data:</strong> RAIS formal employment and wage bills; tariffs from Li (2021) and WTO; UN Comtrade trade flows; IBGE microregion boundaries. Tariff and labor-market data are drawn from the paper's replication package.</p>
+      </details>
+      <details class="econ"><summary>Reproducibility and replication check</summary>
+        <p>Our R replication scripts are in <code>R/</code> of the linked repository. The website uses <code>docs/data.js</code>, built with <code>docs/build/website_data.R</code>; map geometry is generated by <code>docs/build/build_map_shapes.py</code>.</p>
+        <p>Published and replicated Table 1 estimates are compared at the paper's reported rounding precision.</p>
+        <p class="rep-inline"><span id="repCount"></span></p>
+        <details class="econ"><summary>Compare reported estimates</summary>
+          <div class="rep-scroll"><table class="rep-table" id="repMain"></table></div>
+          <details class="econ"><summary>Show all reported years</summary><div id="repFull"></div></details>
+        </details>
+        <p class="footer-note">Published values transcribed from the article; replication estimates rounded to three decimals.</p>
+      </details>
+    </div>
+    <div class="team-credits">
+      <div><span class="smallcap">THE TEAM</span><p>Elia Sanjuan · Roko Rosic · Tadin Morina</p></div>
+      <div><span class="smallcap">UNIVERSITY OF ZURICH</span><p>Empirical Methods · Problem Sets 3 &amp; 4 · December 2026</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="shell footer-inner"><span>THE THIRD COUNTRY / BRAZIL</span><a href="#sources">SOURCES</a><a href="#top">BACK TO TOP ↑</a></div></footer>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="data.js"></script>
+<script src="map-shapes.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
