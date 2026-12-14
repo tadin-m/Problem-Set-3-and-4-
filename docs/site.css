@@ -449,3 +449,18 @@ button{font:inherit;cursor:pointer}
 .footer-details .footer-note{opacity:.75;font-size:12px}
 .sources-clean .team-credits{margin-top:31px}
 @media(max-width:650px){.sources-clean{padding:45px 0}.source-links{flex-direction:column}.source-links a{width:100%}}
+
+/* ===== Mobile fix (14 Dec): charts were squished =====
+   Browsers give <figure> a default 40px side margin; nothing reset it, so every chart card lost 80px of width
+   (on a 390px phone the charts were only ~235px wide). Reset it everywhere and tighten phone padding. */
+figure.viz-card,figure.table-card{margin-left:0;margin-right:0}
+.mini-table td:nth-child(2){font-size:13px;font-weight:inherit;color:inherit}
+@media(max-width:680px){
+  .shell{padding-left:16px;padding-right:16px}
+  .viz-card,.table-card{padding-left:12px;padding-right:12px}
+  .map-card{padding:18px 10px 16px}
+  #yearDetails .viz-card{border:0;box-shadow:none;padding:12px 6px 14px;margin:0}
+  .lg-ends{flex-wrap:wrap;gap:2px 10px}
+  .lg-ends span:nth-child(2){order:3;width:100%;text-align:center}
+  .lg-labels span{font-size:10px}
+}
